@@ -19,7 +19,7 @@ h3{font-size:clamp(1.12rem,1.7vw,1.5rem);line-height:1.2}
 p,li{overflow-wrap:break-word}
 img{display:block;width:100%;height:auto}
 .icon{width:1.15em;height:1.15em;flex:none;vertical-align:middle}
-.wrap{width:min(var(--wrap),calc(100% - var(--edge)*2));margin-inline:auto}
+.wrap{width:calc(100% - var(--edge) - var(--edge));max-width:var(--wrap);margin-inline:auto}
 .skip-link{position:fixed;left:var(--edge);top:10px;transform:translateY(-160%);z-index:10;background:#fff;padding:10px 16px;border-radius:8px}
 .skip-link:focus{transform:none}
 .site-head{background:var(--bg);position:relative;z-index:2}
